@@ -1,0 +1,14 @@
+.cache/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.tools/
+.venv/
+tmp/
+*.zip
+agent-trace/
+evaluation/stage10/
+evaluation/stage10_baseline/
+evaluation/stage11/
+evaluation/v2/

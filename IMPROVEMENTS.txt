@@ -1,0 +1,9 @@
+Use an LLM where language is open-ended, like non-English or ambiguous requests that your rules can't decide. Use a multimodal model where OCR struggles, like your 11 screenshots that are still marked limited. Your visual fallback adapter is already built for that, so enabling it and testing it would be a good next step. Keep the final verdict deterministic, so the model only reads the evidence and never decides compliance.
+
+Good question. First, expose the split between proven leftovers and unproven cases in a side report, so the 403 incomplete rows are triaged. Second, build a held-out check, since you tuned on all 32 samples. Third, get the LLM fallback tested live on non-English requests. Thanks for your time today.
+
+USE AN LLM CALLING AGENT FOR AGETNTIC HACKATHONS
+
+CLEARLY KNOW ABOUT THE WORKFLOW 
+
+EXPLAIN USING A SCENARIO

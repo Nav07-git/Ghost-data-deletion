@@ -1,0 +1,3 @@
+-r requirements-evidence.txt
+# Process memory sampling for local evaluation; not needed by inference tools.
+psutil>=5.9,<8

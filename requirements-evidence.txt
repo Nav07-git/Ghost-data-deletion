@@ -1,0 +1,5 @@
+# Local extraction; no model API is needed for the supplied evidence.
+PyMuPDF==1.28.2
+pdfplumber>=0.11,<1
+pytesseract==0.3.13
+Pillow>=10,<13
